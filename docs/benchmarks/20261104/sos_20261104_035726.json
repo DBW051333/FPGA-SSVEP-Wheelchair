@@ -1,0 +1,9 @@
+{
+  "records": 50,
+  "crc_errors": 0,
+  "source": "physical UART measurements",
+  "P8_scalar_samples_per_second": 99671492.88234578,
+  "p50_ms": 0.16438,
+  "p95_ms": 0.16438,
+  "max_ms": 0.16438
+}

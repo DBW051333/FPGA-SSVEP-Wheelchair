@@ -1,0 +1,10 @@
+{
+  "source": "physical UART",
+  "passed": true,
+  "crc_errors": 0,
+  "scope": "five-band filterbank, four channels x 562 points per band; CRC32 over all output values and channel order",
+  "kind": 12,
+  "cycles": 11680,
+  "ms": 0.18688,
+  "output_samples_per_second": 60145547.94520548
+}

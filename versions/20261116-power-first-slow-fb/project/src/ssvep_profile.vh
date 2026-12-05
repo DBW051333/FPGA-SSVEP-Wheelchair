@@ -1,0 +1,2 @@
+`define SSVEP_ERROR_PC 1465
+`define SSVEP_WINDOW_N 250

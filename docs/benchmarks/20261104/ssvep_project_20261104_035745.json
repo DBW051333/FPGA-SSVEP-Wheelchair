@@ -1,0 +1,9 @@
+{
+  "source": "physical UART",
+  "crc_errors": 0,
+  "cases": 3,
+  "passed": true,
+  "scope": "actual project FBCCA: four channels, 250 samples, five targets; last sample accepted to five scores",
+  "max_ms": 28.91958,
+  "min_ms": 28.66832
+}

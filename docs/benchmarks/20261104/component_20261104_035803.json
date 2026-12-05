@@ -1,0 +1,9 @@
+{
+  "source": "physical UART",
+  "passed": true,
+  "crc_errors": 0,
+  "scope": "one 4x4 whitening and five matrix scorer invocations on synthetic matrix fixtures; excludes filter bank and covariance construction",
+  "kind": 14,
+  "cycles": 32007,
+  "ms": 0.64014
+}

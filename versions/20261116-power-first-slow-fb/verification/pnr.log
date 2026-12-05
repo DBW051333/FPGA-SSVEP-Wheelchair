@@ -1,0 +1,250 @@
+*** GOWIN Tcl Command Line Console  *** 
+Open project <build-staging>/fusion.gprj finished
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file '<build-staging>\src\dashboard_compact_font.sv'
+Analyzing Verilog file '<build-staging>\src\cyton_daisy_rx.sv'
+Analyzing Verilog file '<build-staging>\src\dac_pair_driver.v'
+Analyzing Verilog file '<build-staging>\src\fusion_top.v'
+Analyzing Verilog file '<build-staging>\src\key_filter.v'
+Analyzing Verilog file '<build-staging>\src\motion_link.sv'
+Analyzing Verilog file '<build-staging>\src\panel_reader.v'
+Analyzing Verilog file '<build-staging>\src\pll_init.v'
+Analyzing Verilog file '<build-staging>\src\plla_clock.v'
+Analyzing Verilog file '<build-staging>\src\qmath.sv'
+Analyzing Verilog file '<build-staging>\src\reference_pll.v'
+Analyzing Verilog file '<build-staging>\src\ssvep_hardware_core.sv'
+Analyzing included file '<build-staging>\src\ssvep_hardware_layout.vh'("<build-staging>\src\ssvep_hardware_core.sv":1)
+Back to file '<build-staging>\src\ssvep_hardware_core.sv'("<build-staging>\src\ssvep_hardware_core.sv":1)
+Analyzing Verilog file '<build-staging>\src\ssvep_batch_sos.sv'
+Analyzing included file '<build-staging>\src\ssvep_hardware_layout.vh'("<build-staging>\src\ssvep_batch_sos.sv":1)
+Back to file '<build-staging>\src\ssvep_batch_sos.sv'("<build-staging>\src\ssvep_batch_sos.sv":1)
+Analyzing Verilog file '<build-staging>\src\ssvep_vector_mac.sv'
+Analyzing Verilog file '<build-staging>\src\ssvep_tensor_ram.sv'
+Analyzing Verilog file '<build-staging>\src\ssvep_matrix_mac.sv'
+Analyzing Verilog file '<build-staging>\src\ssvep_jacobi.sv'
+Analyzing Verilog file '<build-staging>\src\ssvep_experiment_top.v'
+Analyzing Verilog file '<build-staging>\src\ssvep_live_frontend.sv'
+Analyzing Verilog file '<build-staging>\src\ssvep_live_kernel.sv'
+Analyzing Verilog file '<build-staging>\src\ssvep_memory.sv'
+Analyzing included file '<build-staging>\src\reference_dpb_init.vh'("<build-staging>\src\ssvep_memory.sv":67)
+Back to file '<build-staging>\src\ssvep_memory.sv'("<build-staging>\src\ssvep_memory.sv":67)
+Analyzing Verilog file '<build-staging>\src\ssvep_renderer.v'
+Analyzing Verilog file '<build-staging>\src\ssvep_segments.v'
+Analyzing Verilog file '<build-staging>\src\ssvep_stimulus.v'
+Analyzing Verilog file '<build-staging>\src\tmds_tx.v'
+Analyzing Verilog file '<build-staging>\src\uart.sv'
+Analyzing Verilog file '<build-staging>\src\video_pll.v'
+Analyzing Verilog file '<build-staging>\src\video_timing.v'
+Analyzing Verilog file '<build-staging>\src\panel_status.sv'
+Analyzing Verilog file '<build-staging>\src\status_cdc.sv'
+Analyzing Verilog file '<build-staging>\src\status_overlay.sv'
+Analyzing included file '<build-staging>\src\status_text.vh'("<build-staging>\src\status_overlay.sv":11)
+Back to file '<build-staging>\src\status_overlay.sv'("<build-staging>\src\status_overlay.sv":11)
+Analyzing Verilog file '<build-staging>\src\diagnostic_stream.sv'
+Analyzing Verilog file '<build-staging>\src\page_command_router.sv'
+Analyzing Verilog file '<build-staging>\src\panel_key_link.sv'
+Analyzing Verilog file '<build-staging>\src\paged_dashboard.sv'
+Analyzing Verilog file '<build-staging>\src\attention_cyton_rx.sv'
+Analyzing Verilog file '<build-staging>\src\attention_welch.sv'
+Analyzing Verilog file '<build-staging>\src\emotion_core.sv'
+Analyzing Verilog file '<build-staging>\src\emotion_divider.sv'
+Analyzing Verilog file '<build-staging>\src\emotion_rx8.sv'
+Analyzing Verilog file '<build-staging>\src\eeg_metrics.sv'
+Compiling module 'fusion_top'("<build-staging>\src\fusion_top.v":1)
+Compiling module 'Reference_PLL'("<build-staging>\src\reference_pll.v":1)
+Compiling module 'plla_clock'("<build-staging>\src\plla_clock.v":2)
+Compiling module 'PLL_INIT(MULTI_FAC=27)'("<build-staging>\src\pll_init.v":4)
+Compiling module 'Gowin_PLL'("<build-staging>\src\video_pll.v":1)
+Compiling module 'plla_clock(FCLK_IN="27",MFRAC=4,ODIV0=10,OUT0="FALSE",OUT1="TRUE")'("<build-staging>\src\plla_clock.v":2)
+Compiling module 'key_filter(DEBOUNCE_CYCLES=540000)'("<build-staging>\src\key_filter.v":1)
+Compiling module 'ssvep_live_frontend(CLOCK_HZ=27000000,AUTO_MODE=1,CONTINUOUS_MODE=1,SAME_TARGET_RETRIGGER=1)'("<build-staging>\src\ssvep_live_frontend.sv":2)
+Compiling module 'uart_tx(CLOCK_HZ=27000000)'("<build-staging>\src\uart.sv":34)
+Compiling module 'uart_rx(CLOCK_HZ=27000000)'("<build-staging>\src\uart.sv":1)
+Compiling module 'cyton_daisy_rx(CLOCK_HZ=27000000)'("<build-staging>\src\cyton_daisy_rx.sv":5)
+Compiling module 'ssvep_live_kernel(CLOCK_HZ=27000000)'("<build-staging>\src\ssvep_live_kernel.sv":4)
+Extracting RAM for identifier 'fifo'("<build-staging>\src\ssvep_live_kernel.sv":38)
+Compiling module 'ssvep_hardware_core'("<build-staging>\src\ssvep_hardware_core.sv":3)
+Extracting RAM for identifier 'bad_count'("<build-staging>\src\ssvep_hardware_core.sv":19)
+Extracting RAM for identifier 'history_bad'("<build-staging>\src\ssvep_hardware_core.sv":19)
+Extracting RAM for identifier 'analysis_mean'("<build-staging>\src\ssvep_hardware_core.sv":31)
+Extracting RAM for identifier 'bank_mean'("<build-staging>\src\ssvep_hardware_core.sv":31)
+Extracting RAM for identifier 'inverse'("<build-staging>\src\ssvep_hardware_core.sv":32)
+Compiling module 'ssvep_data_ram(COMPACT_BAD=1)'("<build-staging>\src\ssvep_memory.sv":3)
+Compiling module 'ssvep_typed_state_ram'("<build-staging>\src\ssvep_memory.sv":91)
+Extracting RAM for identifier 'flags'("<build-staging>\src\ssvep_memory.sv":99)
+WARN  (EX2526) : Entry size 4 at assets/compact_bad.hex:0 does not match memory width 1("<build-staging>\src\ssvep_memory.sv":100)
+Compiling module 'ssvep_data_bank(DEPTH=4096,AW=12,INIT_FILE="assets\compact_numeric_low.hex")'("<build-staging>\src\ssvep_memory.sv":36)
+Extracting RAM for identifier 'memory'("<build-staging>\src\ssvep_memory.sv":45)
+Compiling module 'ssvep_data_bank(DEPTH=1024,AW=10,INIT_FILE="assets\compact_numeric_high.hex")'("<build-staging>\src\ssvep_memory.sv":36)
+Extracting RAM for identifier 'memory'("<build-staging>\src\ssvep_memory.sv":45)
+Compiling module 'ssvep_tensor_ram'("<build-staging>\src\ssvep_tensor_ram.sv":3)
+Compiling module 'ssvep_product_pipe'("<build-staging>\src\qmath.sv":185)
+Compiling module 'qmath(ENABLE_MULTIPLY=0,FAST_DIVIDE=1,RADIX4_DIVIDE=1)'("<build-staging>\src\qmath.sv":4)
+Compiling module 'ssvep_batch_sos'("<build-staging>\src\ssvep_batch_sos.sv":4)
+Extracting RAM for identifier 'coefficient'("<build-staging>\src\ssvep_batch_sos.sv":26)
+Extracting RAM for identifier 'x'("<build-staging>\src\ssvep_batch_sos.sv":27)
+Extracting RAM for identifier 'seed'("<build-staging>\src\ssvep_batch_sos.sv":27)
+Extracting RAM for identifier 'z1'("<build-staging>\src\ssvep_batch_sos.sv":31)
+Extracting RAM for identifier 'z2'("<build-staging>\src\ssvep_batch_sos.sv":31)
+Extracting RAM for identifier 'm1'("<build-staging>\src\ssvep_batch_sos.sv":31)
+Extracting RAM for identifier 'm2'("<build-staging>\src\ssvep_batch_sos.sv":31)
+Compiling module 'ssvep_reference_rom'("<build-staging>\src\ssvep_memory.sv":60)
+Compiling module 'ssvep_vector_mac'("<build-staging>\src\ssvep_vector_mac.sv":2)
+Compiling module 'ssvep_periodic_product'("<build-staging>\src\ssvep_vector_mac.sv":89)
+Compiling module 'ssvep_matrix_mac'("<build-staging>\src\ssvep_matrix_mac.sv":3)
+Extracting RAM for identifier 'left_cache'("<build-staging>\src\ssvep_matrix_mac.sv":15)
+Compiling module 'ssvep_jacobi'("<build-staging>\src\ssvep_jacobi.sv":3)
+Compiling module 'page_command_router(AUTO_MODE=1,CONTINUOUS_MODE=1)'("<build-staging>\src\page_command_router.sv":2)
+Compiling module 'motion_link(CONTINUOUS_MODE=1)'("<build-staging>\src\motion_link.sv":3)
+Compiling module 'dac_pair_driver'("<build-staging>\src\dac_pair_driver.v":3)
+Compiling module 'panel_key_link(CONTINUOUS_MODE=1)'("<build-staging>\src\panel_key_link.sv":3)
+Compiling module 'panel_reader'("<build-staging>\src\panel_reader.v":2)
+Compiling module 'video_timing'("<build-staging>\src\video_timing.v":2)
+Compiling module 'ssvep_stimulus'("<build-staging>\src\ssvep_stimulus.v":2)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 6("<build-staging>\src\ssvep_stimulus.v":73)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("<build-staging>\src\ssvep_stimulus.v":73)
+Compiling module 'eeg_metrics'("<build-staging>\src\eeg_metrics.sv":2)
+Compiling module 'attention_cyton_rx(CLOCK_HZ=27000000)'("<build-staging>\src\attention_cyton_rx.sv":6)
+Compiling module 'emotion_rx8'("<build-staging>\src\emotion_rx8.sv":3)
+Extracting RAM for identifier 'daisy'("<build-staging>\src\emotion_rx8.sv":8)
+WARN  (EX3791) : Expression size 17 truncated to fit in target size 16("<build-staging>\src\emotion_rx8.sv":57)
+Compiling module 'emotion_core'("<build-staging>\src\emotion_core.sv":5)
+Extracting RAM for identifier 'w'("<build-staging>\src\emotion_core.sv":17)
+Extracting RAM for identifier 'sums'("<build-staging>\src\emotion_core.sv":18)
+Extracting RAM for identifier 'memory'("<build-staging>\src\emotion_core.sv":24)
+Extracting RAM for identifier 'memory'("<build-staging>\src\emotion_core.sv":24)
+Extracting RAM for identifier 'memory'("<build-staging>\src\emotion_core.sv":24)
+Extracting RAM for identifier 'memory'("<build-staging>\src\emotion_core.sv":24)
+Extracting RAM for identifier 'memory'("<build-staging>\src\emotion_core.sv":24)
+Extracting RAM for identifier 'memory'("<build-staging>\src\emotion_core.sv":24)
+Extracting RAM for identifier 'memory'("<build-staging>\src\emotion_core.sv":24)
+Extracting RAM for identifier 'memory'("<build-staging>\src\emotion_core.sv":24)
+Extracting RAM for identifier 'means'("<build-staging>\src\emotion_core.sv":32)
+Extracting RAM for identifier 'tok'("<build-staging>\src\emotion_core.sv":33)
+Extracting RAM for identifier 'norm'("<build-staging>\src\emotion_core.sv":33)
+Extracting RAM for identifier 'res'("<build-staging>\src\emotion_core.sv":34)
+Extracting RAM for identifier 'hidden'("<build-staging>\src\emotion_core.sv":34)
+Extracting RAM for identifier 'pooled'("<build-staging>\src\emotion_core.sv":34)
+WARN  (EX2526) : Entry size 8 at assets/emotion_demo_7bit.hex:0 does not match memory width 7("<build-staging>\src\emotion_core.sv":17)
+Compiling module 'emotion_divider(WIDTH=64)'("<build-staging>\src\emotion_divider.sv":2)
+WARN  (EX3791) : Expression size 17 truncated to fit in target size 16("<build-staging>\src\emotion_divider.sv":19)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 18("<build-staging>\src\emotion_core.sv":64)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("<build-staging>\src\emotion_core.sv":74)
+WARN  (EX3791) : Expression size 11 truncated to fit in target size 10("<build-staging>\src\emotion_core.sv":79)
+WARN  (EX3791) : Expression size 8 truncated to fit in target size 7("<build-staging>\src\emotion_core.sv":101)
+WARN  (EX3791) : Expression size 64 truncated to fit in target size 32("<build-staging>\src\emotion_core.sv":105)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("<build-staging>\src\emotion_core.sv":106)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("<build-staging>\src\emotion_core.sv":117)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("<build-staging>\src\emotion_core.sv":118)
+WARN  (EX3791) : Expression size 64 truncated to fit in target size 16("<build-staging>\src\emotion_core.sv":123)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("<build-staging>\src\emotion_core.sv":125)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("<build-staging>\src\emotion_core.sv":126)
+WARN  (EX3791) : Expression size 61 truncated to fit in target size 32("<build-staging>\src\emotion_core.sv":130)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("<build-staging>\src\emotion_core.sv":132)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("<build-staging>\src\emotion_core.sv":139)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("<build-staging>\src\emotion_core.sv":147)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("<build-staging>\src\emotion_core.sv":148)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 16("<build-staging>\src\emotion_core.sv":155)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("<build-staging>\src\emotion_core.sv":169)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("<build-staging>\src\emotion_core.sv":170)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("<build-staging>\src\emotion_core.sv":171)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("<build-staging>\src\emotion_core.sv":175)
+WARN  (EX3791) : Expression size 64 truncated to fit in target size 16("<build-staging>\src\emotion_core.sv":177)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("<build-staging>\src\emotion_core.sv":178)
+Compiling module 'attention_welch'("<build-staging>\src\attention_welch.sv":1)
+Extracting RAM for identifier 'sos'("<build-staging>\src\attention_welch.sv":16)
+Extracting RAM for identifier 'partial_a'("<build-staging>\src\attention_welch.sv":43)
+Extracting RAM for identifier 'partial_b'("<build-staging>\src\attention_welch.sv":43)
+Extracting RAM for identifier 'rolling_a'("<build-staging>\src\attention_welch.sv":45)
+Extracting RAM for identifier 'rolling_b'("<build-staging>\src\attention_welch.sv":45)
+Extracting RAM for identifier 'rolling_bad'("<build-staging>\src\attention_welch.sv":46)
+WARN  (EX3791) : Expression size 46 truncated to fit in target size 40("<build-staging>\src\attention_welch.sv":31)
+Compiling module 'attention_small_ram(WORDS=3)'("<build-staging>\src\attention_welch.sv":195)
+Compiling module 'attention_small_ram'("<build-staging>\src\attention_welch.sv":195)
+WARN  (EX3791) : Expression size 17 truncated to fit in target size 15("<build-staging>\src\attention_welch.sv":69)
+Compiling module 'panel_status'("<build-staging>\src\panel_status.sv":2)
+Compiling module 'status_cdc'("<build-staging>\src\status_cdc.sv":3)
+Compiling module 'status_cdc(WIDTH=34,RESET_DATA=34'b0000000000000000000000000101000000)'("<build-staging>\src\status_cdc.sv":3)
+Compiling module 'paged_dashboard'("<build-staging>\src\paged_dashboard.sv":2)
+Extracting RAM for identifier 'texts'("<build-staging>\src\paged_dashboard.sv":9)
+WARN  (EX3791) : Expression size 10 truncated to fit in target size 9("<build-staging>\src\paged_dashboard.sv":49)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 9("<build-staging>\src\paged_dashboard.sv":50)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 8("<build-staging>\src\paged_dashboard.sv":50)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 9("<build-staging>\src\paged_dashboard.sv":51)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 8("<build-staging>\src\paged_dashboard.sv":51)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 9("<build-staging>\src\paged_dashboard.sv":52)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 8("<build-staging>\src\paged_dashboard.sv":52)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 9("<build-staging>\src\paged_dashboard.sv":53)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 8("<build-staging>\src\paged_dashboard.sv":53)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 9("<build-staging>\src\paged_dashboard.sv":54)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 8("<build-staging>\src\paged_dashboard.sv":54)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 6("<build-staging>\src\paged_dashboard.sv":169)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 6("<build-staging>\src\paged_dashboard.sv":169)
+Compiling module 'dashboard_compact_font'("<build-staging>\src\dashboard_compact_font.sv":3)
+Extracting RAM for identifier 'low'("<build-staging>\src\dashboard_compact_font.sv":5)
+Extracting RAM for identifier 'high'("<build-staging>\src\dashboard_compact_font.sv":6)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 11("<build-staging>\src\paged_dashboard.sv":201)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 10("<build-staging>\src\paged_dashboard.sv":201)
+WARN  (EX3791) : Expression size 10 truncated to fit in target size 4("<build-staging>\src\paged_dashboard.sv":206)
+WARN  (EX3791) : Expression size 11 truncated to fit in target size 4("<build-staging>\src\paged_dashboard.sv":206)
+Compiling module 'tmds_tx'("<build-staging>\src\tmds_tx.v":51)
+Compiling module 'tmds_encode'("<build-staging>\src\tmds_tx.v":2)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 6("<build-staging>\src\tmds_tx.v":25)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 6("<build-staging>\src\tmds_tx.v":28)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 6("<build-staging>\src\tmds_tx.v":31)
+Compiling module 'tmds_lane'("<build-staging>\src\tmds_tx.v":40)
+NOTE  (EX0101) : Current top module is "fusion_top"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+WARN  (IF0007) : Attribute value of 'syn_ramstyle/syn_romstyle' is not applicable("<build-staging>\src\emotion_core.sv":17)
+WARN  (IF0007) : Attribute value of 'syn_ramstyle/syn_romstyle' is not applicable("<build-staging>\src\emotion_core.sv":17)
+WARN  (IF0007) : Attribute value of 'syn_ramstyle/syn_romstyle' is not applicable("<build-staging>\src\emotion_core.sv":17)
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "<build-staging>\impl\gwsynthesis\fusion_single_board.vg" completed
+[100%] Generate report file "<build-staging>\impl\gwsynthesis\fusion_single_board_syn.rpt.html" completed
+GowinSynthesis finish
+Reading netlist file: "<build-staging>\impl\gwsynthesis\fusion_single_board.vg"
+Parsing netlist file "<build-staging>\impl\gwsynthesis\fusion_single_board.vg" completed
+Processing netlist completed
+Reading constraint file: "<build-staging>\constraints\fusion.cst"
+Physical Constraint parsed completed
+Running placement......
+[10%] Placement Phase 0 completed
+[20%] Placement Phase 1 completed
+[30%] Placement Phase 2 completed
+[50%] Placement Phase 3 completed
+Running routing......
+[60%] Routing Phase 0 completed
+[70%] Routing Phase 1 completed
+[80%] Routing Phase 2 completed
+WARN  (PR1014) : Generic routing resource will be used to clock signal 'pclk' by the specified constraint. And then it may lead to the excessive delay or skew
+[90%] Routing Phase 3 completed
+Running timing analysis......
+[95%] Timing analysis completed
+Placement and routing completed
+Bitstream generation in progress......
+Bitstream generation completed
+Running power analysis......
+[100%] Power analysis completed
+Generate file "<build-staging>\impl\pnr\fusion_single_board.power.html" completed
+Generate file "<build-staging>\impl\pnr\fusion_single_board.pin.html" completed
+Generate file "<build-staging>\impl\pnr\fusion_single_board.rpt.html" completed
+Generate file "<build-staging>\impl\pnr\fusion_single_board.rpt.txt" completed
+Generate file "<build-staging>\impl\pnr\fusion_single_board.tr.html" completed
+Generate file "<build-staging>\impl\pnr\fusion_single_board.tr" completed
+Mon Nov 16 22:16:57 2026
+

@@ -1,0 +1,40 @@
+{
+  "model": "compact-convolution-transformer-demo-v1",
+  "trained": false,
+  "demo": true,
+  "seed": 20261028,
+  "sampling_rate_hz": 125,
+  "channels": [
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    12
+  ],
+  "window_samples": 125,
+  "window_hop_samples": 125,
+  "token_count": 5,
+  "embedding": 8,
+  "attention_heads": 1,
+  "depth": 1,
+  "classes": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "weight_q": 8,
+  "weight_sha256": "52d4a894db81460573ae2e140430c0efaadb5644f66b861f63a20c23396743ee",
+  "input": "signed int32 Q8 microvolts; time major, channel order above",
+  "preprocessing": "per-window channel mean, truncate /125; center >>7; int16 saturation",
+  "differences_from_paper": [
+    "8 channels,125Hz",
+    "5 tokens,8 embedding,1 block",
+    "full 8x5 convolution then ReLU and average pooling",
+    "power-of-two std layernorm, fixed gamma=1 beta=0",
+    "exp2 floor LUT softmax, attention score scale 1/4",
+    "ReLU feedforward, global average head, no dropout in inference"
+  ]
+}

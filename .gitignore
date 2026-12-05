@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 /impl/gwsynthesis/
 /impl/pnr/
+/versions/*/project/build/
+/versions/*/project/impl/
+/versions/*/delivery/

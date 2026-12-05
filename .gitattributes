@@ -1,0 +1,3 @@
+# Preserve the release manifest's byte-level hashes across checkouts.
+/versions/20261116-power-first-slow-fb/project/** -text
+/versions/20261116-power-first-slow-fb/verification/** -text

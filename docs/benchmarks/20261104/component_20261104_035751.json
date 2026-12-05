@@ -1,0 +1,12 @@
+{
+  "source": "physical UART",
+  "passed": true,
+  "crc_errors": 0,
+  "scope": "4x4 raw cross-product matrix from 128 vector pairs; all 16 signed 80-bit outputs checked, excludes centering and other FBTCCA stages",
+  "kind": 13,
+  "cycles": 263,
+  "ms": 0.00263,
+  "macs_per_second": 778707224.3346008,
+  "vector_pairs": 128,
+  "output_elements": 16
+}
