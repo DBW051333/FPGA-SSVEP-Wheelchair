@@ -8,8 +8,8 @@
 
 | 版本 | 入口 | 用途 |
 | --- | --- | --- |
-| 2026-11-03 源码提交版 | [根目录 fusion.gprj](fusion.gprj) | 保留原参赛提交的源码、约束及构建入口。 |
-| 2026-11-16 开关机首页、前后减速版 | [fusion.gprj](versions/20261116-power-first-slow-fb/project/fusion.gprj) | 本地最新可追溯交付。包含接收恢复、面板修正、首页调整及前后档 DAC 码变更，适合作为继续维护的基线。 |
+| **2026-11-16 开关机首页、前后减速版** | [fusion.gprj](versions/20261116-power-first-slow-fb/project/fusion.gprj) | `main` 默认工程。包含接收恢复、面板修正、首页调整及前后档 DAC 码变更。 |
+| 2026-11-03 源码提交版 | [fusion.gprj](versions/20261103-submission/fusion.gprj) | 保留原参赛提交的源码、约束及构建入口。 |
 
 11 月 16 日工程包含 [版本说明、引脚和翻页条件](versions/20261116-power-first-slow-fb/README.md)、[RTL 与板级约束](versions/20261116-power-first-slow-fb/project)、[实现与回归记录](versions/20261116-power-first-slow-fb/verification)。比赛报告展示了原型整机与控制界面，报告中的板测未关联到 11 月 16 日位流的 SHA-256，现场使用的具体位流仍待确认。
 
@@ -101,7 +101,7 @@ python tools/simulate.py --tests tb_panel_fix tb_uart_recovery tb_attention_welc
 python tools/package_three_in_one.py --build build/gowin
 ```
 
-构建产物写入 `project/build`，打包输出位于版本目录的 `delivery`。原提交版可从仓库根目录打开 `fusion.gprj` 或运行 `gw_sh build.tcl`。板级管脚、电压定义和面板反馈方向请查阅对应版本的工程约束。
+构建脚本将产物写入 `project/build`，打包输出位于版本目录的 `delivery`。也可在仓库根目录运行 `gw_sh build.tcl`，直接调用 11 月 16 日工程的 Gowin 构建脚本。原提交版可在 [历史工程目录](versions/20261103-submission/) 打开或构建。板级管脚、电压定义和面板反馈方向请查阅对应版本的工程约束。
 
 ## 文档依据
 
